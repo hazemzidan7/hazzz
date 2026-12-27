@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startup جديدة | بنكوّن الفريق المؤسس</title>
+<meta name="description" content="بندوّر على ناس تبني معانا Startup من الصفر. شراكة مش وظيفة.">
+<meta property="og:title" content="بنكوّن الفريق المؤسس لـ Startup جديدة">
+<meta property="og:description" content="أول محطة في العودة 🫡 قدّم لو عندك سابقة أعمال.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f14;--card:#161a22;--line:#2a303c;--text:#f3f1ec;--muted:#a9afbc;--accent:#f2a541}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.wrap{padding:56px 20px 40px;text-align:center}
+.tag{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:4px 16px;font-size:14px}
+h1{font-size:clamp(30px,8vw,52px);font-weight:800;line-height:1.35;margin:20px 0 12px}
+h2{font-size:24px;font-weight:800;margin-bottom:16px}
+p.lead{color:var(--muted);font-size:17px}
+.btn{display:inline-block;background:var(--accent);color:#17130a;font:800 17px Cairo,sans-serif;border:0;border-radius:12px;padding:14px 34px;cursor:pointer;text-decoration:none}
+.btn:disabled{opacity:.6;cursor:wait}
+header .btn{margin-top:28px}
+section{padding:36px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card b{display:block;font-size:17px;margin-bottom:4px}
+.card span{color:var(--muted);font-size:14px}
+ul{list-style:none}
+li{padding-inline-start:26px;position:relative;margin-bottom:8px}
+li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:800}
+.notice{background:rgba(242,165,65,.09);border:1px solid var(--accent);border-radius:14px;padding:20px}
+form{display:grid;gap:16px;margin-top:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--text);font:400 16px Cairo,sans-serif;padding:12px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:20px;height:20px;margin-top:5px;flex:none;accent-color:var(--accent)}
+.hp{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%);pointer-events:none}
+.msg{border-radius:10px;padding:14px;display:none}
+.msg.ok{display:block;background:#12321f;border:1px solid #2f8a55}
+.msg.err{display:block;background:#3a1717;border:1px solid #a84444}
+footer.wrap{padding:32px 20px 48px;text-align:center;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <span class="tag">أول محطة في العودة 🫡</span>
+  <h1>بنجهّز Startup جديدة<br>وبنكوّن الفريق المؤسس</h1>
+  <p class="lead">التمويل متاح، والخطوة الجاية إننا نجمع التيم المناسب ونبدأ التنفيذ بإذن الله.</p>
+  <a class="btn" href="#apply">قدّم دلوقتي</a>
+</header>
+
+<main class="wrap">
+<section>
+  <h2>محتاجين</h2>
+  <div class="grid">
+    <div class="card"><b>1. كاتب قصة وسيناريو</b><span>يكتب الأفكار والسكريبتات بأسلوب يشد.</span></div>
+    <div class="card"><b>2. Graphic Designer</b><span>هوية وتصميمات وشخصيات.</span></div>
+    <div class="card"><b>3. Video Editor</b><span>تحريك ومونتاج.</span></div>
+    <div class="card"><b>4. Voice Over</b><span>راوي وتعليق صوتي.</span></div>
+    <div class="card"><b>5. Social Media Specialist</b><span>نشر ومتابعة الجمهور والأرقام.</span></div>
+    <div class="card"><b>6. Marketing &amp; Business Development</b><span>تسويق وشراكات.</span></div>
+    <div class="card"><b>+ Web Developer</b><span>تخصص إضافي: بناء وتطوير الموقع.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>المطلوب منك</h2>
+  <ul>
+    <li>سابقة أعمال في المجال اللي هتكون معانا فيه. <b>لو معندكش، متقدمش.</b></li>
+    <li>يفضّل تكون خريج.</li>
+    <li>دراية بأدوات الـ AI في مجالك ميزة.</li>
+    <li>متفرغ من 15 لـ20 ساعة أسبوعيًا على الأقل.</li>
+    <li>تقدر تحضر يوم أو يومين في الأسبوع Offline.</li>
+  </ul>
+  <p class="lead">فيه مكان مخصص للشغل متاح طول الأسبوع، تقدر تنزل تشتغل فيه.</p>
+</section>
+
+<section>
+  <div class="notice">
+    <h2>إحنا مش بنجمّع موظفين 🫡</h2>
+    <p>التمويل المتاح لمصاريف تأسيس وتشغيل الـ Startup: الأدوات والبرامج والتطوير والاستضافة والتسويق. <b>مش رواتب.</b></p>
+    <p>بندوّر على ناس تشاركنا في بناء المشروع، وتقدر تشتغل معانا جنب شغلك أو دراستك. حق كل واحد محفوظ باتفاق مكتوب وواضح من البداية، والمسؤوليات محددة للجميع.</p>
+  </div>
+</section>
+
+<section id="apply">
+  <h2>استمارة التقديم</h2>
+  <p class="lead">التقديم والمقابلات والقبول خلال الأسبوع ده.</p>
+  <form id="f">
+    <label>الاسم بالكامل<input name="name" required maxlength="100" autocomplete="name"></label>
+    <label>رقم الواتساب<input name="phone" type="tel" required maxlength="20" autocomplete="tel" dir="ltr" pattern="\+?[0-9 ]{10,18}" title="أرقام إنجليزي، مثال 01012345678"></label>
+    <label>الإيميل<input name="email" type="email" required maxlength="120" autocomplete="email" dir="ltr"></label>
+    <label>المحافظة<input name="city" required maxlength="60"></label>
+    <label>التخصص
+      <select name="role" required>
+        <option value="">اختار</option>
+        <option>كاتب قصة وسيناريو</option>
+        <option>Graphic Designer</option>
+        <option>Video Editor</option>
+        <option>Voice Over</option>
+        <option>Social Media Specialist</option>
+        <option>Marketing &amp; Business Development</option>
+        <option>Web Developer</option>
+      </select>
+    </label>
+    <label>المؤهل (الكلية والقسم، وسنة التخرج)<input name="education" required maxlength="150"></label>
+    <label>لينك سابقة أعمالك (Drive / Behance / YouTube / GitHub)<input name="portfolio" type="url" required maxlength="500" dir="ltr" placeholder="https://"></label>
+    <label>خبرتك باختصار<textarea name="experience" required maxlength="1500"></textarea></label>
+    <label>الأدوات اللي بتشتغل بيها<input name="tools" required maxlength="300"></label>
+    <label>ساعاتك المتاحة في الأسبوع
+      <select name="hours" required><option value="">اختار</option><option>15–20</option><option>أكتر من 20</option><option>أقل من 15</option></select>
+    </label>
+    <label>الحضور Offline
+      <select name="offline" required><option value="">اختار</option><option>يومين في الأسبوع</option><option>يوم في الأسبوع</option><option>مش هقدر</option></select>
+    </label>
+    <label>ليه عايز تشارك في Startup من الصفر؟<textarea name="why" required maxlength="1500"></textarea></label>
+    <label class="check"><input type="checkbox" name="agree" value="نعم" required><span>فاهم إن دي <b>شراكة مش وظيفة، ومفيش مرتب</b>، وإن التفاصيل هتتكتب في اتفاق.</span></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="lead" style="font-size:13px">بياناتك هتستخدم في اختيار الفريق بس.</p>
+    <button class="btn" type="submit">ابعت الطلب</button>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+</section>
+</main>
+<footer class="wrap">خليك متابع معانا ❤️</footer>
+
+<script>
+// الصق هنا رابط الـ Web app من Google Apps Script (شوف SETUP.md)
+const SCRIPT_URL = "";
+
+const f = document.getElementById("f"), msg = document.getElementById("msg");
+const show = (cls, text) => { msg.className = "msg " + cls; msg.textContent = text; };
+f.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (!SCRIPT_URL) return show("err", "التقديم لسه مش مفعّل. جرّب تاني قريب.");
+  const btn = f.querySelector("button");
+  btn.disabled = true; btn.textContent = "بنبعت...";
+  try {
+    const res = await fetch(SCRIPT_URL, { method: "POST", body: new URLSearchParams(new FormData(f)) });
+    const data = await res.json();
+    if (!data.ok) throw new Error();
+    f.reset();
+    show("ok", "وصلنا طلبك ❤️ هنتواصل معاك على الواتساب لو اترشحت للمقابلة.");
+  } catch {
+    show("err", "الطلب ماتبعتش. اتأكد من النت وجرّب تاني.");
+  }
+  btn.disabled = false; btn.textContent = "ابعت الطلب";
+});
+</script>
+</body>
+</html>
