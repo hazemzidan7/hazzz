@@ -1,12 +1,12 @@
-// بيستقبل طلبات التقديم ويضيفها في الـ Google Sheet المربوط بالسكريبت.
+// Receives applications and appends them to the linked Google Sheet.
 const FIELDS = ["name","phone","email","city","role","education","portfolio",
                 "experience","tools","hours","offline","why","agree"];
-const HEADERS = ["التاريخ","الاسم","الواتساب","الإيميل","المحافظة","التخصص","المؤهل","الأعمال",
-                 "الخبرة","الأدوات","الساعات","الحضور","ليه","موافق على الشراكة","الحالة"];
+const HEADERS = ["Date","Name","WhatsApp","Email","Governorate","Role","Education","Portfolio",
+                 "Experience","Tools","Hours","On site","Why","Agreed","Status"];
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
-  if (p.website) return reply({ ok: true });               // فخ للـ bots
+  if (p.website) return reply({ ok: true });               // bot trap
   if (FIELDS.some(k => !String(p[k] || "").trim())) return reply({ ok: false });
 
   const lock = LockService.getScriptLock();
@@ -17,16 +17,15 @@ function doPost(e) {
     if (sheet.getLastRow() === 0) {
       sheet.appendRow(HEADERS);
       sheet.setFrozenRows(1);
-      sheet.setRightToLeft(true);
     }
-    sheet.appendRow([new Date()].concat(FIELDS.map(k => clean(p[k])), ["جديد"]));
+    sheet.appendRow([new Date()].concat(FIELDS.map(k => clean(p[k])), ["New"]));
   } finally {
     lock.releaseLock();
   }
   return reply({ ok: true });
 }
 
-// أي قيمة تبدأ برمز معادلة أو رقم تتخزن كنص
+// Store values that look like formulas or numbers as text
 function clean(v) {
   const s = String(v).slice(0, 1500);
   return /^[=+\-@0-9]/.test(s) ? "'" + s : s;
